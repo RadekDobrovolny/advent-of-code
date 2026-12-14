@@ -8,7 +8,6 @@ with open('input.txt', 'r') as file:
 gizmo_product = 1
 for _ in range(3):
     top = min(counter, key=counter.get)
-    print(top)
     del counter[top]
     gizmo_product *= top
 
